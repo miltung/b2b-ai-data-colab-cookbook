@@ -1,36 +1,40 @@
 # Mirtung Labs — B2B, Finance & AI Research Data APIs
 
-> Ultra-lightweight (256MB HTTP-only, zero browser) Apify Actors, MIT-licensed 5-in-1 MCP servers, Google Colab notebooks, and open Hugging Face/Kaggle datasets for B2B lead generation, SEC EDGAR filings, academic RAG papers, Y Combinator startups, podcast host emails, and Chrome Web Store leads.
+> Ultra-lightweight (256MB HTTP-only, zero headless browser) Apify Actors with full AI-ready JSON schemas (232 documented output fields), MIT-licensed 5-in-1 MCP servers on the Official MCP Registry, Google Colab notebooks, a zero-login 4-tab Hugging Face Space, and open Parquet datasets for B2B lead generation, SEC EDGAR filings, academic RAG papers, Y Combinator startups, podcast host emails, and Chrome Web Store Manifest V3 audits.
 
-All APIs run on Apify's free $5/month tier (no credit card required, ~4,500–5,000 records/month) and return structured JSON, CSV, and AI/RAG-ready Markdown.
+All 17 public Apify Actors run on Apify's free $5/month tier (no credit card required, ~4,500–5,000 records/month) and return structured JSON, CSV, and token-efficient AI/RAG Markdown with full `dataset_schema.json` metadata for `Apify AI` and MCP agents.
 
-## Interactive Demo & Notebooks
-- [Live Browser Data Explorer (HF Space, No Login)](https://huggingface.co/spaces/mirtung/b2b-ai-data-explorer): Interactive filter & CSV export for SEC Form D, Academic RAG, and YC startup datasets.
+## Interactive Demo & Google Colab Notebooks
+- [Live 4-Tab Data Explorer (HF Space, Zero Login)](https://huggingface.co/spaces/mirtung/b2b-ai-data-explorer): Interactive browser filter, RAG Markdown preview, CSV export, and per-tab Apify/Colab/MCP launch bars for Academic RAG, SEC Form D, YC Startups, and Chrome Web Store MV3 datasets.
 - [01 — SEC EDGAR Form D Tracker (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/01_sec_edgar_form_d_tracker.ipynb): Query live U.S. SEC EDGAR Form D startup fundraises via `mirtung/sec-edgar-filings-scraper`.
 - [02 — Academic Papers RAG Pipeline (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/02_academic_papers_rag_pipeline.ipynb): Unified OpenAlex + arXiv + PubMed search & RAG Markdown via `mirtung/academic-research-papers-scraper`.
-- [03 — YC Active & Hiring Startups (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/03_yc_startups_hiring_analysis.ipynb): Analyze actively hiring YC cohorts via `mirtung/y-combinator-startups-directory-scraper`.
-- [04 — Podcast Host MX-Verified Emails (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/04_podcast_host_emails_outreach.ipynb): Extract Apple Podcasts + RSS host emails with DNS MX verification via `mirtung/podcast-directory-host-emails-scraper`.
-- [05 — Chrome Web Store Developer Leads (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/05_chrome_web_store_developer_leads.ipynb): Extract Chrome extension developer emails & Manifest V3 signals via `mirtung/chrome-web-store-scraper-leads`.
+- [03 — YC Active & Hiring Startups (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/03_yc_startups_hiring_analysis.ipynb): Analyze actively hiring YC cohorts & founder socials via `mirtung/y-combinator-startups-directory-scraper`.
+- [04 — Podcast Host MX-Verified Emails (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/04_podcast_host_emails_outreach.ipynb): Extract Apple Podcasts + RSS host emails with live DNS MX verification via `mirtung/podcast-directory-host-emails-scraper`.
+- [05 — Chrome Web Store Developer Leads (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/05_chrome_web_store_developer_leads.ipynb): Audit Manifest V2/V3 permissions & extract developer emails via `mirtung/chrome-web-store-scraper-leads`.
 - [06 — LangChain & CrewAI Agent Integration (Colab)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/06_langchain_crewai_agent.ipynb): Wire Mirtung Labs Actors into LangChain and CrewAI agents using `ApifyActorsTool` and `ApifyClient`.
 
-## Open-Source MCP Servers (MIT License, npm stdio)
-- [mirtung-b2b-intel-mcp](https://github.com/miltung/mirtung-b2b-intel-mcp): `npx -y mirtung-b2b-intel-mcp` — SEC EDGAR, Academic RAG, Eventbrite/Meetup, Chrome Web Store, Hacker News.
-- [mirtung-growth-sales-mcp](https://github.com/miltung/mirtung-growth-sales-mcp): `npx -y mirtung-growth-sales-mcp` — Y Combinator startups, Greenhouse/Lever ATS jobs, website contacts, Shopify, Apple App Store.
-- [mirtung-seo-media-mcp](https://github.com/miltung/mirtung-seo-media-mcp): `npx -y mirtung-seo-media-mcp` — Podcast host emails (MX), Google News URL decoder, Technical SEO/GEO (`llms.txt`), Autocomplete keywords, Bulk email verifier.
+## Open-Source MCP Servers (MIT License, Official MCP Registry + npm)
+- [mirtung-b2b-intel-mcp](https://github.com/miltung/mirtung-b2b-intel-mcp): `npx -y mirtung-b2b-intel-mcp` (`io.github.miltung/mirtung-b2b-intel-mcp`) — SEC EDGAR, Academic RAG, Eventbrite/Meetup, Chrome Web Store, Hacker News.
+- [mirtung-growth-sales-mcp](https://github.com/miltung/mirtung-growth-sales-mcp): `npx -y mirtung-growth-sales-mcp` (`io.github.miltung/mirtung-growth-sales-mcp`) — Y Combinator startups, Greenhouse/Ashby/Lever ATS jobs, website contacts/tech stack, Shopify, Apple App Store.
+- [mirtung-seo-media-mcp](https://github.com/miltung/mirtung-seo-media-mcp): `npx -y mirtung-seo-media-mcp` (`io.github.miltung/mirtung-seo-media-mcp`) — Podcast host emails (DNS MX), Google News URL decoder, Technical SEO/GEO (`llms.txt`), Autocomplete keywords, Bulk B2B email verifier.
 
-## Flagship Apify Actors (256MB HTTP-Only)
+## Flagship Apify Actors (256MB HTTP-Only, Full AI Schemas)
 - [SEC EDGAR Filings Scraper](https://apify.com/mirtung/sec-edgar-filings-scraper): Form D, 10-K, 10-Q, 8-K, Form 4, 13F-HR.
 - [Academic Research Papers 3-in-1](https://apify.com/mirtung/academic-research-papers-scraper): OpenAlex, arXiv & PubMed with DOIs, BibTeX & RAG Markdown.
-- [Y Combinator Startups Directory](https://apify.com/mirtung/y-combinator-startups-directory-scraper): 6,400+ YC startups with hiring signals and founder socials.
-- [Podcast Directory & Host Emails](https://apify.com/mirtung/podcast-directory-host-emails-scraper): Apple Podcasts + RSS with live DNS MX verification.
-- [Chrome Web Store Leads](https://apify.com/mirtung/chrome-web-store-scraper-leads): Developer emails, installs, ratings & Manifest V3 audit.
-- [Full Store Catalog (17 Actors)](https://apify.com/mirtung): All 17 production Actors.
+- [Y Combinator Startups Directory](https://apify.com/mirtung/y-combinator-startups-directory-scraper): 6,400+ YC startups with hiring signals, Inertia.js open jobs & founder socials.
+- [Podcast Directory & Host Emails](https://apify.com/mirtung/podcast-directory-host-emails-scraper): Apple Podcasts + RSS with live DNS MX verification & sponsor signals.
+- [Chrome Web Store Leads & MV3 Audit](https://apify.com/mirtung/chrome-web-store-scraper-leads): Developer emails, installs, ratings & Manifest V2/V3 permission audit.
+- [EU TED & UK Government Tenders Scanner](https://apify.com/mirtung/eu-uk-tenders-mcp-scanner): Live EU & UK public procurement tenders with CPV codes & deadlines.
+- [Full Apify Store Catalog (17 Actors + 44 Published Tasks)](https://apify.com/mirtung): Complete catalog of all 17 production HTTP-only Actors.
 
-## Open Datasets
-- [Academic LLM Agents & RAG (2026)](https://huggingface.co/datasets/mirtung/academic-llm-agents-rag-2026): 100 unified OpenAlex/arXiv/PubMed papers (CC BY 4.0).
+## Open Parquet Datasets (Hugging Face & Kaggle)
+- [Academic LLM Agents & RAG (2026)](https://huggingface.co/datasets/mirtung/academic-llm-agents-rag-2026): 100 unified OpenAlex/arXiv/PubMed papers with RAG Markdown (CC BY 4.0).
 - [US SEC Form D Startup Fundraises (2026)](https://huggingface.co/datasets/mirtung/us-sec-form-d-startup-fundraises-2026): 100 recent SEC Form D filings (CC0).
-- [YC AI & B2B Startups (2026)](https://huggingface.co/datasets/mirtung/yc-ai-b2b-startups-2026): 200 active YC AI & B2B startups (CC BY 4.0).
+- [YC AI & B2B Startups (2026)](https://huggingface.co/datasets/mirtung/yc-ai-b2b-startups-2026): 200 active YC AI & B2B startups with hiring flags (CC BY 4.0).
+- [Chrome Web Store AI & MV3 Extensions (2026)](https://huggingface.co/datasets/mirtung/chrome-web-store-ai-mv3-2026): 118 Manifest V3 AI Chrome extensions with install counts & audit signals (CC BY 4.0).
 
 ## Optional
+- [Technical Tutorials on Dev.to](https://dev.to/mirtunglabs): Deep-dive Node.js HTTP-only scraping & RAG engineering guides (also published in Cubed / In Plain English).
+- [Technical Tutorials on Hashnode](https://mirtung.hashnode.dev): Step-by-step developer guides with runnable code.
 - [Postman Public API Workspace](https://www.postman.com/miltung-7909168): Ready-to-send REST collection for 6 flagship APIs.
-- [Technical Tutorials (Hashnode)](https://mirtung.hashnode.dev): Step-by-step developer guides.
+- [Kaggle Datasets & Starter Notebooks](https://www.kaggle.com/mirtung): All 4 open datasets paired with reproducible Python notebooks.
