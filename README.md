@@ -16,6 +16,7 @@ All notebooks run on Apify's **free $5/month tier** (no credit card required —
 | **Podcast Host Email Finder (Apple Podcasts + RSS + DNS MX Verification)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/04_podcast_host_emails_outreach.ipynb) | [`mirtung/podcast-directory-host-emails-scraper`](https://apify.com/mirtung/podcast-directory-host-emails-scraper?utm_source=github&utm_medium=colab&utm_campaign=cookbook) |
 | **Chrome Web Store Developer Leads & Manifest V3 Audit** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/05_chrome_web_store_developer_leads.ipynb) | [`mirtung/chrome-web-store-scraper-leads`](https://apify.com/mirtung/chrome-web-store-scraper-leads?utm_source=github&utm_medium=colab&utm_campaign=cookbook) |
 | **LangChain & CrewAI Agent Integration (SEC EDGAR + Academic RAG)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/06_langchain_crewai_agent.ipynb) | [`mirtung/sec-edgar-filings-scraper`](https://apify.com/mirtung/sec-edgar-filings-scraper?utm_source=github&utm_medium=colab&utm_campaign=langchain-crewai) |
+| **EU TED & UK Government Tenders Scanner (Public Procurement)** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miltung/b2b-ai-data-colab-cookbook/blob/main/notebooks/07_eu_uk_government_tenders_scanner.ipynb) | [`mirtung/eu-uk-tenders-mcp-scanner`](https://apify.com/mirtung/eu-uk-tenders-mcp-scanner?utm_source=github&utm_medium=colab&utm_campaign=cookbook) |
 
 > **For AI Coding Agents (Claude Code, Cursor, Windsurf):** See [`llms.txt`](./llms.txt) for a structured index of all 17 APIs, 3 MIT MCP servers, datasets, and Colab notebooks.
 
@@ -37,10 +38,11 @@ Prefer querying these datasets conversationally from an AI agent? Use our MIT-li
 - **Growth & Sales Intel (`npx -y mirtung-growth-sales-mcp`):** [github.com/miltung/mirtung-growth-sales-mcp](https://github.com/miltung/mirtung-growth-sales-mcp)
 - **SEO, PR & Media Intel (`npx -y mirtung-seo-media-mcp`):** [github.com/miltung/mirtung-seo-media-mcp](https://github.com/miltung/mirtung-seo-media-mcp)
 
-## Free Sample Datasets (Inspect Output Schemas First)
-- **Hugging Face:** [huggingface.co/mirtung](https://huggingface.co/mirtung)
+## Free Sample Datasets & Live Explorer (Inspect Output Schemas First)
+- **Zero-Login 5-Tab Live Explorer (HF Space):** [huggingface.co/spaces/mirtung/b2b-ai-data-explorer](https://huggingface.co/spaces/mirtung/b2b-ai-data-explorer)
+- **Hugging Face Collection (5 Datasets + Space):** [huggingface.co/collections/mirtung/open-b2b-and-ai-agent-datasets-live-explorer-2026-6b2f6809c5b850c78e0e29f7](https://huggingface.co/collections/mirtung/open-b2b-and-ai-agent-datasets-live-explorer-2026-6b2f6809c5b850c78e0e29f7)
 - **Kaggle:** [kaggle.com/mirtung/datasets](https://www.kaggle.com/mirtung/datasets)
-- **Full Apify Store Profile (17 Actors):** [apify.com/mirtung](https://apify.com/mirtung)
+- **Full Apify Store Profile (17 Actors + 68 Published Tasks):** [apify.com/mirtung](https://apify.com/mirtung)
 
 ## License
 MIT
